@@ -9,4 +9,14 @@ target_compile_options(engine
         -Wall
         -Wextra
         -Wpedantic    
-    )
+)
+add_library(altair_core src/square.cpp)
+
+target_compile_options(altair_core
+    PRIVATE 
+        -Wall
+        -Wextra
+        -Wpedantic    
+)
+target_include_directories(altair_core PUBLIC src)
+target_link_libraries(engine PRIVATE altair_core)

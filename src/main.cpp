@@ -1,9 +1,10 @@
 #include <iostream>
 #include <string_view>
-constexpr std::string_view NOME_MOTORE = "altair";
+#include "square.h"
+constexpr std::string_view ENGINE_NAME = "altair";
 
 int main(){
-    std::cout << "Nome del motore: " << NOME_MOTORE << "\n";
-    
+    std::cout << "Engine name: " << ENGINE_NAME << "\n";
+    std::cout << square_name(6, 7) << "\n";
     return 0;
 }   
