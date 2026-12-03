@@ -1,10 +1,9 @@
 #include <iostream>
-#include <string>
-using namespace std;
-const string NOME_MOTORE = "altair";
+#include <string_view>
+constexpr std::string_view NOME_MOTORE = "altair";
 
 int main(){
-    cout << "Nome del motore: " << NOME_MOTORE << endl;
+    std::cout << "Nome del motore: " << NOME_MOTORE << "\n";
     
     return 0;
 }   
