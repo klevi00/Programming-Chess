@@ -10,7 +10,7 @@ set(CMAKE_CXX_EXTENSIONS OFF)
 set(CMAKE_EXPORT_COMPILE_COMMANDS ON)
 
 # --- Libreria del motore --- 
-add_library(altair_core src/square.cpp)
+add_library(altair_core src/square.cpp src/bitboard.cc)
 target_compile_options(altair_core
     PRIVATE 
         -Wall
@@ -41,3 +41,5 @@ target_compile_options(tests
 
 target_link_libraries(tests PRIVATE altair_core)
 add_test(NAME square_tests COMMAND tests)
+
+
